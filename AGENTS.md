@@ -16,6 +16,8 @@ For all limits and quotas, retrieve from the product's `/platform/limits/` page.
 | `npx wrangler dev` | Local development |
 | `npx wrangler deploy` | Deploy to Cloudflare |
 | `npx wrangler types` | Generate TypeScript types |
+| `bun run check` | Biome: format, lint and import order |
+| `bun run check:fix` | Apply formatting and safe fixes |
 
 Run `wrangler types` after changing bindings in wrangler.jsonc.
 
